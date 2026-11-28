@@ -1,6 +1,6 @@
 /* Otomatik üretildi: otomasyon/urunler.mjs — elle düzenlemeyin. */
 window.URUNLER_DATA = {
-  "generatedAt": "2026-11-28T07:24:05.774Z",
+  "generatedAt": "2026-11-28T19:56:39.016Z",
   "owner": "bmenderes",
   "totalCount": 2,
   "items": [
@@ -54,7 +54,7 @@ window.URUNLER_DATA = {
       ],
       "language": "",
       "stars": 0,
-      "totalDownloads": 0,
+      "totalDownloads": 3,
       "homepageUrl": "",
       "sourceUrl": "",
       "releaseUrl": "https://github.com/bmenderes/bmenderes.github.io/releases/tag/hidude-v0.1.0",
@@ -65,7 +65,7 @@ window.URUNLER_DATA = {
           "platform": "android",
           "sizeBytes": 95955190,
           "sizeLabel": "91.5 MB",
-          "downloadCount": 0,
+          "downloadCount": 3,
           "url": "https://github.com/bmenderes/bmenderes.github.io/releases/download/hidude-v0.1.0/HiDude-v0.1.0-beta.apk"
         }
       ]

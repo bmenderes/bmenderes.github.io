@@ -1,6 +1,6 @@
 /* Otomatik üretildi: otomasyon/urunler.mjs — elle düzenlemeyin. */
 window.URUNLER_DATA = {
-  "generatedAt": "2026-11-29T07:15:52.443Z",
+  "generatedAt": "2026-11-29T14:14:42.902Z",
   "owner": "bmenderes",
   "totalCount": 2,
   "items": [
@@ -47,8 +47,8 @@ window.URUNLER_DATA = {
           "Sign in with your Google account and download the on-device offline AI model once in Settings."
         ]
       },
-      "version": "v0.1.0",
-      "updatedAt": "2026-11-28T07:23:38Z",
+      "version": "v0.2.0",
+      "updatedAt": "2026-11-29T14:14:17Z",
       "categories": [
         "android"
       ],
@@ -57,16 +57,16 @@ window.URUNLER_DATA = {
       "totalDownloads": 4,
       "homepageUrl": "",
       "sourceUrl": "",
-      "releaseUrl": "https://github.com/bmenderes/bmenderes.github.io/releases/tag/hidude-v0.1.0",
-      "releaseNotes": "HiDude v0.1.0 (Beta) — SIM Kartsiz, Uctan Uca Sifreli Iletisim ve Cevrimdisi Yapay Zeka\n\nBu surumde neler var?\n- Google hesabi ve Wi-Fi uzerinden SIM kartsiz mesajlasma, sesli ve tam ekran goruntulu arama (DTLS-SRTP P2P + Double Ratchet E2EE)\n- Google FCM ile uygulama tamamen kapaliyken <1 saniyede cagri ve mesaj uyandirmasi\n- Canli Kamera Cevirisi (fotograf cekmeden gercek zamanli yazi tarama ve cevrimdisi ceviri)\n- Cevrimdisi HiDude Asistani: cocuklara uygun gunluk degisen kesif sorulari ve otomatik bellek koruma kilidi\n- Uygulama ici otomatik surum kontrolu ve tek tikla Guncelle bildirimi\n\nKurulum Notu:\n1. Indirilen HiDude-v0.1.0-beta.apk dosyasina dokunun; Android izin isterse 'Bu kaynaktan yuklemeye izin ver' secenegini acin.\n2. Google hesabinizla giris yapip Ayarlar bolumunden yerel Qwen3.5-2B modelini bir kez indirin.",
+      "releaseUrl": "https://github.com/bmenderes/bmenderes.github.io/releases/tag/hidude-v0.2.0",
+      "releaseNotes": "HiDude v0.2.0 beta surumu. Bu paket; SIM kart gerektirmeyen Google ile girisli mesajlasma, guvenli sesli/goruntulu gorusme, canli kamera cevirisi, cihaz ici yapay zeka asistani, ebeveyn kontrolleri ve sifreli Drive yedegini icerir.\n\nAPK Android 8.0 (API 26) ve sonrasi cihazlar icindir. Indirdikten sonra Android'in bu kaynaktan uygulama yukleme iznini etkinlestirmeniz gerekebilir.",
       "assets": [
         {
-          "name": "HiDude-v0.1.0-beta.apk",
+          "name": "HiDude-v0.2.0-beta.apk",
           "platform": "android",
-          "sizeBytes": 95955190,
-          "sizeLabel": "91.5 MB",
-          "downloadCount": 4,
-          "url": "https://github.com/bmenderes/bmenderes.github.io/releases/download/hidude-v0.1.0/HiDude-v0.1.0-beta.apk"
+          "sizeBytes": 108437456,
+          "sizeLabel": "103.4 MB",
+          "downloadCount": 0,
+          "url": "https://github.com/bmenderes/bmenderes.github.io/releases/download/hidude-v0.2.0/app-debug.apk"
         }
       ]
     },

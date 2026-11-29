@@ -108,7 +108,7 @@ function normalizeAssets(releaseObj) {
   return assets
     .filter((asset) => asset && asset.name && asset.browser_download_url && isDownloadableAsset(asset.name))
     .map((asset) => ({
-      name: asset.name,
+      name: String(asset.label || asset.name),
       platform: classifyAssetPlatform(asset.name),
       sizeBytes: Number(asset.size || 0),
       sizeLabel: formatBytes(asset.size),

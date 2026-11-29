@@ -1,6 +1,6 @@
 /* Otomatik üretildi: otomasyon/urunler.mjs — elle düzenlemeyin. */
 window.URUNLER_DATA = {
-  "generatedAt": "2026-11-29T14:14:42.902Z",
+  "generatedAt": "2026-11-29T14:20:26.605Z",
   "owner": "bmenderes",
   "totalCount": 2,
   "items": [
@@ -54,7 +54,7 @@ window.URUNLER_DATA = {
       ],
       "language": "",
       "stars": 0,
-      "totalDownloads": 4,
+      "totalDownloads": 0,
       "homepageUrl": "",
       "sourceUrl": "",
       "releaseUrl": "https://github.com/bmenderes/bmenderes.github.io/releases/tag/hidude-v0.2.0",

@@ -1,6 +1,6 @@
 /* Otomatik üretildi: otomasyon/urunler.mjs — elle düzenlemeyin. */
 window.URUNLER_DATA = {
-  "generatedAt": "2026-12-06T20:24:45.287Z",
+  "generatedAt": "2026-12-09T03:41:33.598Z",
   "owner": "bmenderes",
   "totalCount": 2,
   "items": [
@@ -110,7 +110,7 @@ window.URUNLER_DATA = {
       ],
       "language": "Python",
       "stars": 0,
-      "totalDownloads": 2,
+      "totalDownloads": 3,
       "homepageUrl": "",
       "sourceUrl": "https://github.com/bmenderes/aktapokus-ai-studio",
       "releaseUrl": "https://github.com/bmenderes/aktapokus-ai-studio/releases/tag/v0.2.0",
@@ -121,7 +121,7 @@ window.URUNLER_DATA = {
           "platform": "archive",
           "sizeBytes": 1956322,
           "sizeLabel": "1.9 MB",
-          "downloadCount": 2,
+          "downloadCount": 3,
           "url": "https://github.com/bmenderes/aktapokus-ai-studio/releases/download/v0.2.0/aktapokus-ai-studio-0.2.0.zip"
         }
       ]

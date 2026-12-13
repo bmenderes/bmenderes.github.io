@@ -1,79 +1,27 @@
-/* MANŞET — TEKNOLOJİ. Otomasyon bu dosyayı yeniden yazar; sayfa bunu okur.
-   Biçim:
-   window.MANSET_TEKNOLOJI = {
-     tarih: "YYYY-AA-GG",
-     baslik: "Teknoloji",
-     mansetler: [ { metin, detay, kaynak, url, tur, guven, dil, yayin_tarihi, dogrulama } ]
-   };
-   - İlk satır büyük manşet, kalanlar liste olarak basılır (en fazla 5 satır gösterilir).
-   - metin  : ana sayfada görünen manşet (tek cümle, ~140 karakter)
-   - detay  : manşete tıklanınca açılan ayrıntı (1-2 cümle, ~220 karakter)
-   - kaynak : kısa kaynak adı (envanterdeki id)
-   - url    : habere git linki, https://
-   - tur    : hizli-haber, teknik-analiz, sektor-ekonomi, arastirma
-   - guven  : bagimsiz veya uretici
-   - dil    : tr veya en
-   - yayin_tarihi: YYYY-AA-GG
-   - dogrulama: tek-kaynak veya ikinci-kaynak
-*/
+/* Teknoloji manşetleri. Bu dosyayı otomasyon yazar; sayfa bunu okur. */
 window.MANSET_TEKNOLOJI = {
-  tarih: "2026-10-30",
+  tarih: "2026-12-13",
   baslik: "Teknoloji",
   mansetler: [
-    {
-      metin: "Binance, kripto tarihinin en büyük soygununda 6,3 milyar dolar çalındığını açıkladı.",
-      detay: "Borsa para çekme işlemlerini durdurdu. Olay TechCrunch, The Verge ve Bloomberg'in ana sayfalarında yer alıyor.",
-      kaynak: "techcrunch",
-      url: "https://techcrunch.com/",
-      tur: "hizli-haber",
-      guven: "bagimsiz",
-      dil: "en",
-      yayin_tarihi: "2026-10-30",
-      dogrulama: "ikinci-kaynak"
-    },
-    {
-      metin: "Anthropic, halka arz için ABD SEC'e S-1 kaydı sundu.",
-      detay: "Şirket, A sınıfı hisselerinin halka arzı için kayıt beyanını duyurdu. Bloomberg ve The Decoder da konuyu işliyor.",
-      kaynak: "anthropic",
-      url: "https://www.anthropic.com/news",
-      tur: "resmi-duyuru",
-      guven: "uretici",
-      dil: "en",
-      yayin_tarihi: "2026-10-30",
-      dogrulama: "ikinci-kaynak"
-    },
-    {
-      metin: "Google DeepMind, Argon'dan iki hafta sonra Gemini 4 Carbon modelini yayınladı.",
-      detay: "Şirket Gemini 4 Carbon'u yeni öncü modeli olarak duyurdu; The Decoder'a göre Argon'a göre genel kazanımlar sunuyor.",
-      kaynak: "deepmind",
-      url: "https://deepmind.google/discover/blog/",
-      tur: "arastirma",
-      guven: "uretici",
-      dil: "en",
-      yayin_tarihi: "2026-10-30",
-      dogrulama: "ikinci-kaynak"
-    },
-    {
-      metin: "DoorDash, Instacart'ı 17 milyar dolara satın alacak.",
-      detay: "TechCrunch'ın bildirdiği anlaşma, yemek ve market teslimat sektöründe büyük bir birleşme anlamına geliyor.",
-      kaynak: "techcrunch",
-      url: "https://techcrunch.com/",
-      tur: "hizli-haber",
-      guven: "bagimsiz",
-      dil: "en",
-      yayin_tarihi: "2026-10-30",
-      dogrulama: "tek-kaynak"
-    },
-    {
-      metin: "Mistral, kodlama odaklı Le Chonk modelini yayınladı; model Hugging Face'te de yer alıyor.",
-      detay: "The Decoder, modelin güçlü olduğunu ancak genel olarak Çinli rakiplerin gerisinde kaldığını yazıyor. Hugging Face blogu da Mistral Large 4 olarak duyurdu.",
-      kaynak: "decoder",
-      url: "https://the-decoder.com/",
-      tur: "hizli-haber",
-      guven: "bagimsiz",
-      dil: "en",
-      yayin_tarihi: "2026-10-29",
-      dogrulama: "ikinci-kaynak"
-    }
+    { metin: "DC’deki 60 kişilik grup, Megaspeed çip kaçakçılığını ortaya çıkardı.", detay: "Grup, startup gibi çalışıyor ve çip kaçakçılığı sorununu çok daha büyük bir problem olarak nitelendiriyor.", kaynak: "techcrunch", url: "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-13", dogrulama: "tek-kaynak" },
+    { metin: "Rivian’ın otonomi yatırımı sonuç vermeye başladı.", detay: "TechCrunch Mobility, Rivian’ın sürücüsüz araç teknolojisinin performansının iyileştiğini ve pazarda etkisini artırdığını belirtiyor.", kaynak: "techcrunch", url: "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-13", dogrulama: "tek-kaynak" },
+    { metin: "İnternette dolaşan AI Viking temalı içerikler daha derin bir sorunu işaret ediyor.", detay: "Bu videolar, aşırı sağ politik hareketlerle ilişkilendirilen Viking imajlarını AI tarafından üretildiğini gösteriyor.", kaynak: "techcrunch", url: "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-13", dogrulama: "tek-kaynak" },
+    { metin: "Nvidia, Nanolize ile kod tabanlarını %45‑%59 daha az satırla yeniden oluşturuyor.", detay: "Araştırma ekibi, AI ajanlarının açık kaynak projelerini daha kompakt hâle getirdiğini duyurdu.", kaynak: "decoder", url: "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-13", dogrulama: "tek-kaynak" },
+    { metin: "Tetris gibi oyunlar, AI destekli siber saldırıları yavaşlatabilir.", detay: "Araştırmacılar, klasik bulmaca oyunlarının yapay zekâ tabanlı saldırı araçlarını engellemede kullanılabileceğini buldu.", kaynak: "techcrunch", url: "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-13", dogrulama: "tek-kaynak" },
+    { metin: "Boox Picco, taşınabilir e‑okuyucu pazarında yeni bir krallık kuruyor.", detay: "Kompakt tasarımı ve yüksek çözünürlükli e‑ink ekranı, uzun okuma seansları için ideal bir seçenek sunuyor.", kaynak: "verge", url: "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-13", dogrulama: "tek-kaynak" },
+    { metin: "GPT‑6.3 Astra, 20 dakikada mikrofilm tarayıcısını tek başına çalıştırdı.", detay: "OpenAI’nin yeni modeli, bilgisayar kullanım yeteneğiyle karmaşık ekipmanları hızlıca öğrenebildiğini gösterdi.", kaynak: "decoder", url: "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-13", dogrulama: "tek-kaynak" },
+    { metin: "DJI Osmo Pocket 4P ve Insta360 Luna Ultra karşılaştırıldı, kazanan yok.", detay: "İki kamera, 2026 yılının en popüler cihazları olarak test edildi ve her ikisi de farklı senaryolarda güçlü performans sergiledi.", kaynak: "verge", url: "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-13", dogrulama: "tek-kaynak" },
+    { metin: "Açık uçlu görevler, AI eleştirmenlerinin düşündüğü kadar kalıcı bir engel olmayabilir.", detay: "Araştırmacılar, AI’nın felsefi ve hukuki soruları çözmede beklenenden daha hızlı ilerlediğini belirtiyor.", kaynak: "decoder", url: "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-13", dogrulama: "tek-kaynak" },
+    { metin: "Rocco Essential Fridge, daha uygun fiyatlı akıllı buzdolabı olarak tanıtıldı.", detay: "Yeni model, içecek sıcaklığını izleyen akıllı sensörler sunuyor ancak bazı kullanıcılar doğruluk sorunları yaşadığını belirtiyor.", kaynak: "wired", url: "https://www.wired.com/review/rocco-essential-fridge/", tur: "magazin-kultur", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-13", dogrulama: "tek-kaynak" },
+    { metin: "Google Nano Banana 3, görüntü düzenlemede yeni bir dönemi başlatıyor.", detay: "Model, ışık ayarı, katman ayırma ve metin düzenleme gibi işlemleri hassas bir şekilde yapabiliyor.", kaynak: "wired", url: "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/", tur: "magazin-kultur", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-13", dogrulama: "tek-kaynak" },
+    { metin: "OpenAI, yeni bir uzatılmış Riemann hipotezi kanıtını süper‑AI tarafından üretildiğini duyurdu.", detay: "12 yeni matematik makalesi arasında yaklaşık 150 sayfalık bir kanıt yer alıyor; bir profesör bunu 'psikedelik bir rüya' olarak nitelendirdi.", kaynak: "decoder", url: "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-13", dogrulama: "tek-kaynak" },
+    { metin: "Stanford araştırmacıları, insan yönetim ilkelerini AI ajan takımlarına uygulamayı inceliyor.", detay: "Erken testlerde, örgütsel davranış prensiplerine dayalı tasarım, AI ekiplerinin koordinasyonunu artırıyor.", kaynak: "decoder", url: "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-13", dogrulama: "tek-kaynak" },
+    { metin: "Google, GPT‑6.3 Astra için Codex’in kalıcı modunu tanıttı.", detay: "Bu mod, modelin çok adımlı projelerde tekrar eden komutlara ihtiyaç duymadan çalışmasını sağlıyor.", kaynak: "decoder", url: "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-13", dogrulama: "tek-kaynak" },
+    { metin: "Google, veri etiketleme girişimi Mercor ile iş birliğini durdurdu.", detay: "Şirket, Mercor’un Çin’deki faaliyetleriyle ilgili iddialara yanıt olarak iş birliğini askıya aldığını açıkladı.", kaynak: "techcrunch", url: "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-12", dogrulama: "tek-kaynak" },
+    { metin: "Brooklyn’ın Pioneer Works, Palantir partisi için özür diledi.", detay: "Sanat merkezi, şirketin davet ettiği bir tatil partisinin ardından kamuoyundan özür istedi.", kaynak: "techcrunch", url: "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-12", dogrulama: "tek-kaynak" },
+    { metin: "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays", kaynak: "verge", url: "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-13", dogrulama: "tek-kaynak" },
+    { metin: "My favorite albums of 2026", kaynak: "verge", url: "https://www.theverge.com/entertainment/1055235/best-albums-of-2026", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-13", dogrulama: "tek-kaynak" },
+    { metin: "Sega wants players to vote on what franchise to bring back in 2027", kaynak: "verge", url: "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-13", dogrulama: "tek-kaynak" },
+    { metin: "Dune vs. Avengers is a fight for the soul of blockbuster movies", kaynak: "verge", url: "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-13", dogrulama: "tek-kaynak" }
   ]
 };

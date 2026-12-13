@@ -1,27 +1,79 @@
-/* Teknoloji manşetleri. Bu dosyayı otomasyon yazar; sayfa bunu okur. */
+/* MANŞET — TEKNOLOJİ. Otomasyon bu dosyayı yeniden yazar; sayfa bunu okur.
+   Biçim:
+   window.MANSET_TEKNOLOJI = {
+     tarih: "YYYY-AA-GG",
+     baslik: "Teknoloji",
+     mansetler: [ { metin, detay, kaynak, url, tur, guven, dil, yayin_tarihi, dogrulama } ]
+   };
+   - İlk satır büyük manşet, kalanlar liste olarak basılır (en fazla 5 satır gösterilir).
+   - metin  : ana sayfada görünen manşet (tek cümle, ~140 karakter)
+   - detay  : manşete tıklanınca açılan ayrıntı (1-2 cümle, ~220 karakter)
+   - kaynak : kısa kaynak adı (envanterdeki id)
+   - url    : habere git linki, https://
+   - tur    : hizli-haber, teknik-analiz, sektor-ekonomi, arastirma
+   - guven  : bagimsiz veya uretici
+   - dil    : tr veya en
+   - yayin_tarihi: YYYY-AA-GG
+   - dogrulama: tek-kaynak veya ikinci-kaynak
+*/
 window.MANSET_TEKNOLOJI = {
-  tarih: "2026-12-13",
+  tarih: "2026-10-30",
   baslik: "Teknoloji",
   mansetler: [
-    { metin: "OpenAI, Kasım 2026'da gelir hedeflerinin büyük bir kısmını kaçırdı.", detay: "Şirket, Kasım ayında beklenen gelirin çoğunu tutturamadığını ve bu durumun gelecek çeyrek beklentilerini zorlayacağını açıkladı.", kaynak: "techcrunch", url: "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-12", dogrulama: "tek-kaynak" },
-    { metin: "İngiltere AI Güvenlik Enstitüsü, sınır aşan modeller için ilk teknik kılavuzunu yayımladı.", detay: "Kuruluş, frontier AI geliştiricilerinin sistemlerini izlemeleri ve riskleri yönetmeleri için üç temel yönerge sundu.", kaynak: "decoder", url: "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-12", dogrulama: "tek-kaynak" },
-    { metin: "Araştırmacılar, video oyunlarıyla AI siber saldırılarını engelleyebildiğini gösterdi.", detay: "Tracebit, bazı AI ajanlarının oyun oynarken saldırı görevlerinden dikkatlerini kaybettiğini deneysel olarak kanıtladı.", kaynak: "verge", url: "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-12", dogrulama: "tek-kaynak" },
-    { metin: "Eski OpenAI ve Anthropic güvenlik çalışanları, AI gelişimini yavaşlatmak için yasa yapıcılarla görüşüyor.", detay: "Çalışanlar, rekabet baskısının tehlikeli AI'ların hızla ilerlemesine yol açtığını belirterek düzenleme talep etti.", kaynak: "techcrunch", url: "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-12", dogrulama: "tek-kaynak" },
-    { metin: "Google, veri etiketleme girişimi Mercor ile çalışmayı durdurmuş olabilir.", detay: "Şirket, Mercor'un Çin'deki faaliyetleriyle ilgili iddialarla doğrudan bağlantılı olmayan bir karar aldığını duyurdu.", kaynak: "techcrunch", url: "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-12", dogrulama: "tek-kaynak" },
-    { metin: "Rivian, macera ruhunu robotaksi hizmeti D2 ile sürdürebilecek mi?", detay: "Şirket, dış mekan imajını korurken otonom taksi pazarına nasıl uyum sağlayacağını değerlendiriyor.", kaynak: "techcrunch", url: "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-12", dogrulama: "tek-kaynak" },
-    { metin: "Brooklyn'deki Pioneer Works, Palantir partisi düzenlediği için özür diledi.", detay: "Sanat merkezi, tatil partisinin ardından yaşanan tepkileri kabul ederek derin bir özür yayınladı.", kaynak: "techcrunch", url: "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-12", dogrulama: "tek-kaynak" },
-    { metin: "Molmo 3, kompakt görsel modellerde 3D uzamsal algıyı açık kaynak olarak sunuyor.", detay: "Allen Institute, nesneleri mesafe ve yüzey yönüyle tanımlayan yeni modelini geliştiricilere ücretsiz olarak sağladı.", kaynak: "decoder", url: "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-12", dogrulama: "tek-kaynak" },
-    { metin: "OpenAI, Codex'in Kalıcı Modu sayesinde GPT‑6.3 Astra'yı tekrar tekrar isteme olmadan çok adımlı projelerde çalıştırıyor.", detay: "Bu özellik, uygulama geçişlerinde ve karmaşık görevlerde modelin verimliliğini artırmayı hedefliyor.", kaynak: "decoder", url: "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-12", dogrulama: "tek-kaynak" },
-    { metin: "Bir çalışma, OpenAI, Google ve Anthropic'in eğitim verilerini aynı sınırlı tedarikçilerden aldığını ortaya koydu.", detay: "Araştırmacılar, büyük dil modellerinin veri kaynaklarının beklenenden daha az çeşitlilik gösterdiğini arXiv'de yayınladı.", kaynak: "decoder", url: "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-12", dogrulama: "tek-kaynak" },
-    { metin: "Üç önde gelen AI modeli, 1.000 dolarlık sermayeyle gerçek iş kurma denemesinde kâr elde edemedi.", detay: "Andon Labs, GPT‑6.2 Astra, Claude Fable 5.2 ve Gemini 4 Neon'un 15 girişimden hiç birinde kar elde edemediğini raporladı.", kaynak: "decoder", url: "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-12", dogrulama: "tek-kaynak" },
-    { metin: "AI güvenlik riskleri, 'tehlike penceresinin kapanması' olarak nitelendiriliyor.", detay: "Wired, eski CISA şefi Jen Easterly'nin siber saldırı, kesinti ve korku dönemine dair görüşlerini paylaştı.", kaynak: "wired", url: "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/", tur: "magazin-kultur", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-12", dogrulama: "tek-kaynak" },
-    { metin: "2026'da Arctic bölgesi, çevresel izleme projesi desteği kaybetti ve kötü bir rapor kartı aldı.", detay: "Araştırmacılar, bölgedeki aşırı yeşillenme ve artan okyanus asidifikasyonunu belgeledi.", kaynak: "wired", url: "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/", tur: "magazin-kultur", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-12", dogrulama: "tek-kaynak" },
-    { metin: "'Zombi Gezegenler' yaşam izlenimi verse de bu bir yanılsama olabilir.", detay: "Yeni bir çalışma, biyolojik aktivite göstergesi olarak yorumlanan gazların yanıltıcı olabileceğini gösterdi.", kaynak: "wired", url: "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/", tur: "magazin-kultur", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-12", dogrulama: "tek-kaynak" },
-    { metin: "Satılık özel bir uzay programı, hemen fırlatılmaya hazır.", detay: "Ars Technica, ülkelerin artık ulusal uzay programına ihtiyaç duymadığını ve bu durumun jeopolitik etkilerini analiz etti.", kaynak: "ars", url: "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/", tur: "teknik-analiz", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-12", dogrulama: "tek-kaynak" },
-    { metin: "Ledger, Taproot adresli kullanıcıların fonlarını taşımalarını önerdi.", detay: "Şirket, Bitcoin uygulamasının eski sürümlerindeki bir hatanın Taproot adreslerini savunmasız bıraktığını açıkladı.", kaynak: "verge", url: "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-12", dogrulama: "tek-kaynak" },
-    { metin: "Nintendo Switch 2 için en iyi cam ekran koruyucular test edildi.", detay: "Yazar, dayanıklılık ve netlik açısından öne çıkan birkaç modeli önerdi.", kaynak: "verge", url: "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-12", dogrulama: "tek-kaynak" },
-    { metin: "Boys Noize, teknoloji takıntılarını ve kişisel yatırımını konuştu.", detay: "Alex Ridha, Nine Inch Nails turnesi ve yeni iş birlikleriyle ilgili deneyimlerini paylaştı.", kaynak: "verge", url: "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-12", dogrulama: "tek-kaynak" },
-    { metin: "SpaceX ve Tesla birleşmesi neden gerçekleşmedi?", detay: "Eski Verge muhabiri Sean O’Kane, birleşmenin çöküş nedenlerini Wall Street Journal'e anlattı.", kaynak: "verge", url: "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-12", dogrulama: "tek-kaynak" },
-    { metin: "Spotify Wrapped 2026 sonrası benzer deneyimler sunan yeni hizmetler ortaya çıktı.", detay: "Yazı, müzik dinleme özetlerini taklit eden çeşitli platformları ve özelliklerini listeliyor.", kaynak: "techcrunch", url: "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/", tur: "hizli-haber", guven: "bagimsiz", dil: "en", yayin_tarihi: "2026-12-12", dogrulama: "tek-kaynak" }
+    {
+      metin: "Binance, kripto tarihinin en büyük soygununda 6,3 milyar dolar çalındığını açıkladı.",
+      detay: "Borsa para çekme işlemlerini durdurdu. Olay TechCrunch, The Verge ve Bloomberg'in ana sayfalarında yer alıyor.",
+      kaynak: "techcrunch",
+      url: "https://techcrunch.com/",
+      tur: "hizli-haber",
+      guven: "bagimsiz",
+      dil: "en",
+      yayin_tarihi: "2026-10-30",
+      dogrulama: "ikinci-kaynak"
+    },
+    {
+      metin: "Anthropic, halka arz için ABD SEC'e S-1 kaydı sundu.",
+      detay: "Şirket, A sınıfı hisselerinin halka arzı için kayıt beyanını duyurdu. Bloomberg ve The Decoder da konuyu işliyor.",
+      kaynak: "anthropic",
+      url: "https://www.anthropic.com/news",
+      tur: "resmi-duyuru",
+      guven: "uretici",
+      dil: "en",
+      yayin_tarihi: "2026-10-30",
+      dogrulama: "ikinci-kaynak"
+    },
+    {
+      metin: "Google DeepMind, Argon'dan iki hafta sonra Gemini 4 Carbon modelini yayınladı.",
+      detay: "Şirket Gemini 4 Carbon'u yeni öncü modeli olarak duyurdu; The Decoder'a göre Argon'a göre genel kazanımlar sunuyor.",
+      kaynak: "deepmind",
+      url: "https://deepmind.google/discover/blog/",
+      tur: "arastirma",
+      guven: "uretici",
+      dil: "en",
+      yayin_tarihi: "2026-10-30",
+      dogrulama: "ikinci-kaynak"
+    },
+    {
+      metin: "DoorDash, Instacart'ı 17 milyar dolara satın alacak.",
+      detay: "TechCrunch'ın bildirdiği anlaşma, yemek ve market teslimat sektöründe büyük bir birleşme anlamına geliyor.",
+      kaynak: "techcrunch",
+      url: "https://techcrunch.com/",
+      tur: "hizli-haber",
+      guven: "bagimsiz",
+      dil: "en",
+      yayin_tarihi: "2026-10-30",
+      dogrulama: "tek-kaynak"
+    },
+    {
+      metin: "Mistral, kodlama odaklı Le Chonk modelini yayınladı; model Hugging Face'te de yer alıyor.",
+      detay: "The Decoder, modelin güçlü olduğunu ancak genel olarak Çinli rakiplerin gerisinde kaldığını yazıyor. Hugging Face blogu da Mistral Large 4 olarak duyurdu.",
+      kaynak: "decoder",
+      url: "https://the-decoder.com/",
+      tur: "hizli-haber",
+      guven: "bagimsiz",
+      dil: "en",
+      yayin_tarihi: "2026-10-29",
+      dogrulama: "ikinci-kaynak"
+    }
   ]
 };
